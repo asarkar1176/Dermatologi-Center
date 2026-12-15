@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --clinic-ivory: #faf8f3;
+  --clinic-beige: #efeae0;
+  --clinic-sage: #7a8b7b;
+  --clinic-gold: #c6a972;
+  --clinic-teal: #163b3d;
+  --clinic-ink: #1d2422;
+  --clinic-muted: #5a6460;
+  --clinic-border: rgba(29, 36, 34, 0.1);
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --clinic-radius: 0.75rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--clinic-ivory);
+    color: var(--clinic-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--clinic-ivory);
+    color: var(--clinic-ink);
+    font-family: var(--font-body);
+    line-height: 1.6;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--clinic-teal);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Dermatologi Center",
+  "description": "Expert Care. Healthy Skin. Renewed Confidence. Modern dermatology, skin care, hair care and aesthetic treatment clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
